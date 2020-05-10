@@ -1,4 +1,4 @@
-Backend development | WG – week 1 | Romy Wiedijk | klas 202 | 500783772 | Danny de Vries | 7/5/2020
+Backend Development | WG – week 1 | Romy | 7/5/2020
 
 # WG – week 1
 

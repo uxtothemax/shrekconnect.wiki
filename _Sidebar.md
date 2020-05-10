@@ -4,4 +4,4 @@
 
 ## **[Week 1](https://github.com/uxtothemax/shrekconnect/wiki/be-week-1)**
 
-* [Notes](https://github.com/uxtothemax/shrekconnect/wiki/be--week-1-notes)
+* [Excercises](https://github.com/uxtothemax/shrekconnect/wiki/be--week-1-ex)

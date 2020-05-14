@@ -1,1 +1,1 @@
-Welcome to the shrekconnect wiki!
+Welcome to the Shrek Connect wiki!

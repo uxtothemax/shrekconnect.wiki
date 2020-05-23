@@ -16,3 +16,5 @@
 
 * [Style Guide](https://github.com/uxtothemax/shrekconnect/wiki/Style-Guide)
 * [Wireframes](https://github.com/uxtothemax/shrekconnect/wiki/Wireframes)
+
+## **[Notes](https://github.com/uxtothemax/shrekconnect/wiki/Notes)**

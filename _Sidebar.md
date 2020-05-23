@@ -1,13 +1,18 @@
 # **[Home](https://github.com/uxtothemax/shrekconnect/wiki/Home)**
+
+## **[Concept](https://github.com/uxtothemax/shrekconnect/wiki/Concept)**
  
 ## **[Research](https://github.com/uxtothemax/shrekconnect/wiki/Research)**
 
+### **[Feature](https://github.com/uxtothemax/shrekconnect/wiki/Feature)**
+
 * [Benchmarking](https://github.com/uxtothemax/shrekconnect/wiki/Benchmarking)
+
+### **[Tech Stack](https://github.com/uxtothemax/shrekconnect/wiki/Tech-Stack)**
+
+* [Linting](https://github.com/uxtothemax/shrekconnect/wiki/Linting)
 
 ## **[Design](https://github.com/uxtothemax/shrekconnect/wiki/Design)**
 
 * [Style Guide](https://github.com/uxtothemax/shrekconnect/wiki/Style-Guide)
 * [Wireframes](https://github.com/uxtothemax/shrekconnect/wiki/Wireframes)
-
-## **[Tech Stack](https://github.com/uxtothemax/shrekconnect/wiki/Tech-Stack)**
-* [Linting](https://github.com/uxtothemax/shrekconnect/wiki/Linting)

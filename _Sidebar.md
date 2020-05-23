@@ -18,3 +18,7 @@
 * [Wireframes](https://github.com/uxtothemax/shrekconnect/wiki/Wireframes)
 
 ## **[Notes](https://github.com/uxtothemax/shrekconnect/wiki/Notes)**
+
+### **[Eloquent JavaScript](https://github.com/uxtothemax/shrekconnect/wiki/Eloquent-JavaScript)**
+
+### **[Lessons (Dutch)](https://github.com/uxtothemax/shrekconnect/wiki/Lessons)**

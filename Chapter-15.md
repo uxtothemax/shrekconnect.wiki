@@ -21,10 +21,9 @@
 </script>
 ```
 
-
 ### Scroll events
 
-The following example draws a progress bar above the document and updates it to fill up as you scroll down:
+Drawing a progress bar above the document and update it to fill up as you scroll down with the following code:
 
 ```
 <style>
@@ -51,7 +50,7 @@ The following example draws a progress bar above the document and updates it to 
 
 ### Focus events
 
-When an element gains focus, the browser fires a &quot;focus&quot; event on it. When it loses focus, the element gets a &quot;blur&quot; event.
+An element can gain focus, the browser fires a `focus` event on it. It's called a `blur` event when the element loses focus.
 
 ```
 <script>

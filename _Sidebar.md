@@ -13,8 +13,8 @@
 ### [Research](https://github.com/uxtothemax/shrekconnect/wiki/Research)
 
 * [Benchmarking](https://github.com/uxtothemax/shrekconnect/wiki/Benchmarking)
-* [Linting](https://github.com/uxtothemax/shrekconnect/wiki/Linting)
 * [Editors](https://github.com/uxtothemax/shrekconnect/wiki/Editors)
+* [Linters](https://github.com/uxtothemax/shrekconnect/wiki/Linters)
 * [Extensions](https://github.com/uxtothemax/shrekconnect/wiki/Extensions)
 * [Packages](https://github.com/uxtothemax/shrekconnect/wiki/Packages)
 * [Templating Engines](https://github.com/uxtothemax/shrekconnect/wiki/Templating-Engines)

@@ -1,23 +1,42 @@
 # **[Home](https://github.com/uxtothemax/shrekconnect/wiki/Home)**
 
-## **[Concept](https://github.com/uxtothemax/shrekconnect/wiki/Concept)**
+## **[1. Concept](https://github.com/uxtothemax/shrekconnect/wiki/Concept)**
 
-## **[Project Tech](https://github.com/uxtothemax/shrekconnect/wiki/Project-Tech)**
+## **[2. Project Tech](https://github.com/uxtothemax/shrekconnect/wiki/Project-Tech)**
 
-* [Benchmarking](https://github.com/uxtothemax/shrekconnect/wiki/Benchmarking)
+### [Design](https://github.com/uxtothemax/shrekconnect/wiki/Design)
+
 * [Style Guide](https://github.com/uxtothemax/shrekconnect/wiki/Style-Guide)
 * [Wireframes](https://github.com/uxtothemax/shrekconnect/wiki/Wireframes)
+* [Wireflow](https://github.com/uxtothemax/shrekconnect/wiki/Wireflow)
 
-## **[Frontend](https://github.com/uxtothemax/shrekconnect/wiki/Frontend)**
+### [Research](https://github.com/uxtothemax/shrekconnect/wiki/Research)
 
-* [Code plan](https://github.com/uxtothemax/shrekconnect/wiki/Code-Plan)
-
-## **[Backend](https://github.com/uxtothemax/shrekconnect/wiki/Backend)**
-
+* [Benchmarking](https://github.com/uxtothemax/shrekconnect/wiki/Benchmarking)
 * [Linting](https://github.com/uxtothemax/shrekconnect/wiki/Linting)
+* [Editors](https://github.com/uxtothemax/shrekconnect/wiki/Editors)
+* [Extensions](https://github.com/uxtothemax/shrekconnect/wiki/Extensions)
+* [Packages](https://github.com/uxtothemax/shrekconnect/wiki/Packages)
+* [Templating Engines](https://github.com/uxtothemax/shrekconnect/wiki/Templating-Engines)
 
-## **[Notes](https://github.com/uxtothemax/shrekconnect/wiki/Notes)**
+## **[3. Frontend](https://github.com/uxtothemax/shrekconnect/wiki/Frontend)**
 
-### **[Eloquent JavaScript](https://github.com/uxtothemax/shrekconnect/wiki/Eloquent-JavaScript)**
+### [JavaScript Concepts](https://github.com/uxtothemax/shrekconnect/wiki/JavaScript-Concepts)
 
-### **[Lessons (Dutch)](https://github.com/uxtothemax/shrekconnect/wiki/Lessons)**
+* [Scope](https://github.com/uxtothemax/shrekconnect/wiki/Scope)
+* [Context](https://github.com/uxtothemax/shrekconnect/wiki/Context)
+* [Closure](https://github.com/uxtothemax/shrekconnect/wiki/Closure)
+* [Hoisting](https://github.com/uxtothemax/shrekconnect/wiki/Hoisting)
+
+### [Frontend Component](https://github.com/uxtothemax/shrekconnect/wiki/Frontend-Component)
+
+* [Progressive Enhancement](https://github.com/uxtothemax/shrekconnect/wiki/Progressive-Enhancement)
+* [Code Plan](https://github.com/uxtothemax/shrekconnect/wiki/Code-Plan)
+
+## **[4. Backend](https://github.com/uxtothemax/shrekconnect/wiki/Backend)**
+
+## **[5. Notes](https://github.com/uxtothemax/shrekconnect/wiki/Notes)**
+
+### **[a. Eloquent JavaScript](https://github.com/uxtothemax/shrekconnect/wiki/Eloquent-JavaScript)**
+
+### **[b. Lessons (Dutch)](https://github.com/uxtothemax/shrekconnect/wiki/Lessons)**

@@ -4,7 +4,7 @@
  
 ## **[Research](https://github.com/uxtothemax/shrekconnect/wiki/Research)**
 
-### **[Project Tech](https://github.com/uxtothemax/shrekconnect/wiki/Feature)**
+### **[Project Tech](https://github.com/uxtothemax/shrekconnect/wiki/Project-Tech)**
 
 * [Benchmarking](https://github.com/uxtothemax/shrekconnect/wiki/Benchmarking)
 

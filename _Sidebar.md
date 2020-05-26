@@ -12,7 +12,7 @@
 
 * [Code plan](https://github.com/uxtothemax/shrekconnect/wiki/Code-Plan)
 
-### **[Tech Stack](https://github.com/uxtothemax/shrekconnect/wiki/Tech-Stack)**
+### **[Backend](https://github.com/uxtothemax/shrekconnect/wiki/Tech-Stack)**
 
 * [Linting](https://github.com/uxtothemax/shrekconnect/wiki/Linting)
 

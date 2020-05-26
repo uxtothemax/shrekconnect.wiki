@@ -7,6 +7,8 @@
 ### **[Project Tech](https://github.com/uxtothemax/shrekconnect/wiki/Project-Tech)**
 
 * [Benchmarking](https://github.com/uxtothemax/shrekconnect/wiki/Benchmarking)
+* [Style Guide](https://github.com/uxtothemax/shrekconnect/wiki/Style-Guide)
+* [Wireframes](https://github.com/uxtothemax/shrekconnect/wiki/Wireframes)
 
 ### **[Frontend](https://github.com/uxtothemax/shrekconnect/wiki/Frontend)**
 
@@ -15,11 +17,6 @@
 ### **[Backend](https://github.com/uxtothemax/shrekconnect/wiki/Backend)**
 
 * [Linting](https://github.com/uxtothemax/shrekconnect/wiki/Linting)
-
-## **[Design](https://github.com/uxtothemax/shrekconnect/wiki/Design)**
-
-* [Style Guide](https://github.com/uxtothemax/shrekconnect/wiki/Style-Guide)
-* [Wireframes](https://github.com/uxtothemax/shrekconnect/wiki/Wireframes)
 
 ## **[Notes](https://github.com/uxtothemax/shrekconnect/wiki/Notes)**
 

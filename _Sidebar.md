@@ -37,6 +37,6 @@
 
 ## **[5. Notes](https://github.com/uxtothemax/shrekconnect/wiki/Notes)**
 
-### **[a. Eloquent JavaScript](https://github.com/uxtothemax/shrekconnect/wiki/Eloquent-JavaScript)**
+### **[Eloquent JavaScript](https://github.com/uxtothemax/shrekconnect/wiki/Eloquent-JavaScript)**
 
-### **[b. Lessons (Dutch)](https://github.com/uxtothemax/shrekconnect/wiki/Lessons)**
+### **[Lessons (Dutch)](https://github.com/uxtothemax/shrekconnect/wiki/Lessons)**

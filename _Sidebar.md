@@ -4,7 +4,7 @@
  
 ## **[Research](https://github.com/uxtothemax/shrekconnect/wiki/Research)**
 
-### **[Feature](https://github.com/uxtothemax/shrekconnect/wiki/Feature)**
+### **[Project Tech](https://github.com/uxtothemax/shrekconnect/wiki/Feature)**
 
 * [Benchmarking](https://github.com/uxtothemax/shrekconnect/wiki/Benchmarking)
 
@@ -12,7 +12,7 @@
 
 * [Code plan](https://github.com/uxtothemax/shrekconnect/wiki/Code-Plan)
 
-### **[Backend](https://github.com/uxtothemax/shrekconnect/wiki/Tech-Stack)**
+### **[Backend](https://github.com/uxtothemax/shrekconnect/wiki/Backend)**
 
 * [Linting](https://github.com/uxtothemax/shrekconnect/wiki/Linting)
 

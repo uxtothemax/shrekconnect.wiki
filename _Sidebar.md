@@ -42,6 +42,3 @@
 * [Chapter 13: JavaScript And The Browser](https://github.com/uxtothemax/shrekconnect/wiki/Chapter-13)
 * [Chapter 14: The Document Object Model](https://github.com/uxtothemax/shrekconnect/wiki/Chapter-14)
 * [Chapter 15: Handling Events](https://github.com/uxtothemax/shrekconnect/wiki/Chapter-15)
-* [Chapter 18: HTTP and Forms](https://github.com/uxtothemax/shrekconnect/wiki/Chapter-18)
-
-### **[Lessons (Dutch)](https://github.com/uxtothemax/shrekconnect/wiki/Lessons)**

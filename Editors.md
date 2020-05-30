@@ -1,8 +1,10 @@
+I've used Atom for almost two years and I was curious if there was a better alternative. After doing some desk research where I've listed key features, pros and cons, I have tested Visual Studio Code to see if it could compete with Atom.
+
+# Desk research
+
 ## Visual Studio Code
 
 ![Visual-Studio-Code](https://user-images.githubusercontent.com/64483507/83331376-44208f00-a296-11ea-9a9a-20e627e916f0.jpg)
-
-###
 
 ### Key features
 
@@ -26,8 +28,6 @@
 ## Atom
 
 ![atom](https://user-images.githubusercontent.com/64483507/83331377-44208f00-a296-11ea-838d-196e672183aa.jpg)
-
-###
 
 ### Key features
 
@@ -53,8 +53,6 @@
 ## Sublime Text
 
 ![sublime-text](https://user-images.githubusercontent.com/64483507/83331375-4387f880-a296-11ea-801b-c8d4d47278f2.jpg)
-
-###
 
 ### Key features
 
@@ -102,17 +100,17 @@
 - no autocompletion
 - no third part plugins
 
-## Tested
+# Tested editors
 
-### Atom
+## Atom
 
 I&#39;ve been using Atom for almost two years now. The tool has a good interface and is highly customizable by installing extensions and themes. The only thing I don&#39;t like about it is the loading time for opening folders, but that&#39;s a small issue.
 
-### Visual Studio Code
+## Visual Studio Code
 
 After doing some desk research, I have tested Visual Studio Code. VS Code has some features, which I had to manually add to Atom, already built in by default, like a dark theme and the sidebar navigation. It also has a built in terminal, which uses Windows PowerShell. The terminal works well, but it&#39;s not a must have for me.
 
-## My choice
+# My choice
 
 ![atom-logo](https://user-images.githubusercontent.com/64483507/83331379-44b92580-a296-11ea-8f10-f769ec653db2.png)
 

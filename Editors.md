@@ -120,10 +120,11 @@ ____________________
 
 ## Sources
 
-Microsoft. (2016, 14 april). _Visual Studio Code - Code Editing. Redefined_. Geraadpleegd op 25 mei 2020, van [https://code.visualstudio.com/](https://code.visualstudio.com/)
 
-Keeton, B. J. (2019, 26 februari). _The 11 Best Code Editors for 2019_. Geraadpleegd op 25 mei 2020, van [https://www.elegantthemes.com/blog/resources/best-code-editors](https://www.elegantthemes.com/blog/resources/best-code-editors)
+15 Best Free Code Editors for Windows & Mac [2020 Update]. (2020, April 22). Retrieved May 30, 2020, from https://www.guru99.com/best-free-code-editors-windows-mac.html
 
-_15 Best Free Code Editors for Windows &amp; Mac [2020 Update]_. (2020, 22 april). Geraadpleegd op 25 mei 2020, van [https://www.guru99.com/best-free-code-editors-windows-mac.html](https://www.guru99.com/best-free-code-editors-windows-mac.html)
+Keeton, B. J. (2019, February 26). The 11 Best Code Editors for 2019. Retrieved May 30, 2020, from https://www.elegantthemes.com/blog/resources/best-code-editors
 
-MyThemeShop. (2020, 22 januari). _16 Best Code Editors for Windows and Mac (2019) @_. Geraadpleegd op 25 mei 2020, van [https://mythemeshop.com/blog/code-editors/](https://mythemeshop.com/blog/code-editors/)
+Microsoft. (2016, April 14). Visual Studio Code - Code Editing. Redefined. Retrieved May 30, 2020, from https://code.visualstudio.com/
+
+MyThemeShop. (2020, January 22). 16 Best Code Editors for Windows and Mac (2019) @. Retrieved May 25, 2020, from https://mythemeshop.com/blog/code-editors/

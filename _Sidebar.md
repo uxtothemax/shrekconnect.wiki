@@ -1,8 +1,6 @@
 # **[Home](https://github.com/uxtothemax/shrekconnect/wiki/Home)**
 
-## **[1. Concept](https://github.com/uxtothemax/shrekconnect/wiki/Concept)**
-
-## **[2. Project Tech](https://github.com/uxtothemax/shrekconnect/wiki/Project-Tech)**
+## **[1. Project Tech](https://github.com/uxtothemax/shrekconnect/wiki/Project-Tech)**
 
 ### [Design](https://github.com/uxtothemax/shrekconnect/wiki/Design)
 
@@ -19,7 +17,7 @@
 * [Packages](https://github.com/uxtothemax/shrekconnect/wiki/Packages)
 * [Templating Engines](https://github.com/uxtothemax/shrekconnect/wiki/Templating-Engines)
 
-## **[3. Frontend](https://github.com/uxtothemax/shrekconnect/wiki/Frontend)**
+## **[2. Frontend](https://github.com/uxtothemax/shrekconnect/wiki/Frontend)**
 
 ### [JavaScript Concepts](https://github.com/uxtothemax/shrekconnect/wiki/JavaScript-Concepts)
 
@@ -33,9 +31,9 @@
 * [Progressive Enhancement](https://github.com/uxtothemax/shrekconnect/wiki/Progressive-Enhancement)
 * [Code Plan](https://github.com/uxtothemax/shrekconnect/wiki/Code-Plan)
 
-## **[4. Backend](https://github.com/uxtothemax/shrekconnect/wiki/Backend)**
+## **[3. Backend](https://github.com/uxtothemax/shrekconnect/wiki/Backend)**
 
-## **[5. Notes](https://github.com/uxtothemax/shrekconnect/wiki/Notes)**
+## **[4. Notes](https://github.com/uxtothemax/shrekconnect/wiki/Notes)**
 
 ### **[Eloquent JavaScript](https://github.com/uxtothemax/shrekconnect/wiki/Eloquent-JavaScript)**
 

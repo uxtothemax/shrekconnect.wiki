@@ -114,6 +114,8 @@ After doing some desk research, I have tested Visual Studio Code. VS Code has so
 
 ![atom-logo](https://user-images.githubusercontent.com/64483507/83331379-44b92580-a296-11ea-8f10-f769ec653db2.png)
 
+### Atom
+
 Overall I reckoned it would be better for me to stick with Atom for this project. I&#39;ve already installed several extensions that improve my workflow and it will take time to get to know VS Code. Maybe I will use VS Code on a future project though.
 
 ____________________

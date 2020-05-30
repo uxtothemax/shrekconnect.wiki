@@ -35,7 +35,7 @@ When transitioning to the team assignment, it would be valuable for everyone to 
 
 ---
 
-#### Sources
+### Sources
 
 Bellairs, R. (2019, March 19). What Is Lint Code? And Why Is Linting Important? Retrieved May 23, 2020, from [https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important](https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important)
 

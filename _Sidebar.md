@@ -20,9 +20,6 @@
 ## **[2. Frontend](https://github.com/uxtothemax/shrekconnect/wiki/Frontend)**
 
 * [A1 Assignment](https://github.com/uxtothemax/shrekconnect/wiki/A1)
-
-### [Frontend Component](https://github.com/uxtothemax/shrekconnect/wiki/Frontend-Component)
-
 * [Progressive Enhancement](https://github.com/uxtothemax/shrekconnect/wiki/Progressive-Enhancement)
 * [Code Plan](https://github.com/uxtothemax/shrekconnect/wiki/Code-Plan)
 

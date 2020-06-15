@@ -19,12 +19,7 @@
 
 ## **[2. Frontend](https://github.com/uxtothemax/shrekconnect/wiki/Frontend)**
 
-### [JavaScript Concepts](https://github.com/uxtothemax/shrekconnect/wiki/JavaScript-Concepts)
-
-* [Scope](https://github.com/uxtothemax/shrekconnect/wiki/Scope)
-* [Context](https://github.com/uxtothemax/shrekconnect/wiki/Context)
-* [Closure](https://github.com/uxtothemax/shrekconnect/wiki/Closure)
-* [Hoisting](https://github.com/uxtothemax/shrekconnect/wiki/Hoisting)
+* [A1 Assignment](https://github.com/uxtothemax/shrekconnect/wiki/A1)
 
 ### [Frontend Component](https://github.com/uxtothemax/shrekconnect/wiki/Frontend-Component)
 

@@ -23,12 +23,12 @@
 * [Progressive Enhancement](https://github.com/uxtothemax/shrekconnect/wiki/Progressive-Enhancement)
 * [Code Plan](https://github.com/uxtothemax/shrekconnect/wiki/Code-Plan)
 
-## **[3. Backend](https://github.com/uxtothemax/shrekconnect/wiki/Backend)**
-
-## **[4. Notes](https://github.com/uxtothemax/shrekconnect/wiki/Notes)**
-
 ### **[Eloquent JavaScript](https://github.com/uxtothemax/shrekconnect/wiki/Eloquent-JavaScript)**
 
 * [Chapter 13: JavaScript And The Browser](https://github.com/uxtothemax/shrekconnect/wiki/Chapter-13)
 * [Chapter 14: The Document Object Model](https://github.com/uxtothemax/shrekconnect/wiki/Chapter-14)
 * [Chapter 15: Handling Events](https://github.com/uxtothemax/shrekconnect/wiki/Chapter-15)
+
+## **[3. Backend](https://github.com/uxtothemax/shrekconnect/wiki/Backend)**
+
+## **[4. Notes](https://github.com/uxtothemax/shrekconnect/wiki/Notes)**

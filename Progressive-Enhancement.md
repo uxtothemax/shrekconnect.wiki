@@ -28,7 +28,7 @@ Back to birthdays. I don't see the appeal, but people seem to love those. An ice
 
 ![progressive-enhancement-cake-js](https://user-images.githubusercontent.com/64483507/85226938-5a73c380-b3da-11ea-924d-a86405be457b.jpg)
 
-The last step is adding extra funcionality with JavaScript. Again, this is also not necessary for your website to be working, but HTML and CSS will certainly limit you in functionality, where JavaScript can offer your users a better experience.
+The last step is adding extra functionality with JavaScript. Again, this is also not necessary for your website to be working, but HTML and CSS will certainly limit you in functionality, where JavaScript can offer your users a better experience.
 
 ## Other examples
 

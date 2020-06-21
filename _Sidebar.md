@@ -14,7 +14,7 @@
 [👓 Editors](Editors)  
 [⚠️ Linters](Linters)  
 [🦾 Extensions](Extensions)  
-[📔 Notes Lessons](Notes-Backend)
+[📔 Notes Lessons](Notes-Project)
 
 ## 2. Frontend
 

@@ -1,6 +1,6 @@
 # **[Home](Home)**
 
-## 1. Project Tech
+## Project Tech
 
 ### Design
 
@@ -16,7 +16,7 @@
 [🦾 Extensions](Extensions)  
 [📔 Notes Lessons (Dutch)](Notes-Project)
 
-## 2. Frontend
+## Frontend
 
 [💯 A1 Assignment](A1)  
 [🍰 Progressive Enhancement](Progressive-Enhancement)  
@@ -24,7 +24,7 @@
 [📑 Eloquent JavaScript Notes](Eloquent-JavaScript)  
 [🎵 Notes Lessons (Dutch)](Notes-Frontend)
 
-## 3. Backend
+## Backend
 
 [🔐 Topic: Helmet](Helmet)  
 [📓 Notes Lessons (Dutch)](Notes-Backend)

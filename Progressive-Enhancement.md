@@ -51,3 +51,15 @@ You can also compare it to a peanut M&M, if you choose to:
 ![progressive-enhancement-js](https://user-images.githubusercontent.com/64483507/85227006-b1799880-b3da-11ea-90a7-b4823c120a53.jpg)
 
 [(Dwyer, 2009)](#Sources)
+
+____
+
+### Sources
+
+Dwyer, S. (2009, April 22). Progressive Enhancement: What It Is, And How To Use It? Retrieved from https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+Gustafson, A. (2008, October 7). The Chocolatey Layers of Progressive Enhancement [illustration]. Retrieved from https://alistapart.com/article/understandingprogressiveenhancement/
+
+Tse, T. (2017, February 15). What is Progressive Enhancement and Why Should You Care? [illustration]. Retrieved from https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
+
+Wikipedia contributors. (2020, June 10). Birthday cake. Retrieved from https://en.wikipedia.org/wiki/Birthday_cake

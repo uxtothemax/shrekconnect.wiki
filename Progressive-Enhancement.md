@@ -24,7 +24,7 @@ So, after writing HTML, you want to make your site is visually pleasing and user
 
 ## Javascript: the candles
 
-Back to birthdays. I don't see the appeal, but people seem to love those. An iced cake will nurture you, make you happy, pay your bills, but where's the show, the pzazz? The ancient Greeks knew how to answer that question when [they tributed Artemis, goddess of the moon](#Sources). Candles! Everyone loves that awkward moment when you are put on the spot to blow out all candles at once, a skill which you only practice once a year.
+Back to birthdays. I don't see the appeal, but people seem to love those. An iced cake will nurture you, make you happy, pay your bills. But where's the show, the pzazz? The ancient Greeks knew how to answer that question when [they tributed Artemis, goddess of the moon](#Sources). Candles! Everyone loves that awkward moment when you are put on the spot to blow out all candles at once, a skill which you only practice once a year.
 
 ![progressive-enhancement-cake-js](https://user-images.githubusercontent.com/64483507/85226938-5a73c380-b3da-11ea-924d-a86405be457b.jpg)
 

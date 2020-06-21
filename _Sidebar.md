@@ -1,14 +1,14 @@
 # **[Home](Home)**
 
-## **[1. Project Tech](Project-Tech)**
+## 1. Project Tech
 
-### [Design](Design)
+### Design
 
 [🎨 Style Guide](Style-Guide)  
 [👽 Wireframes](Wireframes)  
 [💧 Wireflow](Wireflow)
 
-### [Research](Research)
+### Research
 
 [🛋️ Benchmarking](Benchmarking)  
 [👓 Editors](Editors)  
@@ -16,7 +16,7 @@
 [🦾 Extensions](Extensions)  
 [📔 Notes Lessons](Notes-Backend)
 
-## [2. Frontend](Frontend)
+## 2. Frontend
 
 [💯 A1 Assignment](A1)  
 [🍰 Progressive Enhancement](Progressive-Enhancement)  
@@ -24,7 +24,7 @@
 [📑 Eloquent JavaScript Notes](Eloquent-JavaScript)  
 [🎵 Notes Lessons](Notes-Frontend)
 
-## [3. Backend](Backend)
+## 3. Backend
 
 [🔐 Topic: Helmet](Helmet)  
 [📓 Notes Lessons](Notes-Backend)

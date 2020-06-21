@@ -1,36 +1,30 @@
-# **[Home](https://github.com/uxtothemax/shrekconnect/wiki/Home)**
+# **[Home](Home)**
 
-## **[1. Project Tech](https://github.com/uxtothemax/shrekconnect/wiki/Project-Tech)**
+## **[1. Project Tech](Project-Tech)**
 
-### [Design](https://github.com/uxtothemax/shrekconnect/wiki/Design)
+### [Design](Design)
 
-* [Style Guide](https://github.com/uxtothemax/shrekconnect/wiki/Style-Guide)
-* [Wireframes](https://github.com/uxtothemax/shrekconnect/wiki/Wireframes)
-* [Wireflow](https://github.com/uxtothemax/shrekconnect/wiki/Wireflow)
+[🎨 Style Guide](Style-Guide)  
+[👽 Wireframes](Wireframes)  
+[💧 Wireflow](Wireflow)
 
-### [Research](https://github.com/uxtothemax/shrekconnect/wiki/Research)
+### [Research](Research)
 
-* [Benchmarking](https://github.com/uxtothemax/shrekconnect/wiki/Benchmarking)
-* [Editors](https://github.com/uxtothemax/shrekconnect/wiki/Editors)
-* [Linters](https://github.com/uxtothemax/shrekconnect/wiki/Linters)
-* [Extensions](https://github.com/uxtothemax/shrekconnect/wiki/Extensions)
-* [Packages](https://github.com/uxtothemax/shrekconnect/wiki/Packages)
-* [Templating Engines](https://github.com/uxtothemax/shrekconnect/wiki/Templating-Engines)
+[🛋️ Benchmarking](Benchmarking)  
+[👓 Editors](Editors)  
+[⚠️ Linters](Linters)  
+[🦾 Extensions](Extensions)  
+[📔 Notes Lessons](Notes-Backend)
 
-## **[2. Frontend](https://github.com/uxtothemax/shrekconnect/wiki/Frontend)**
+## [2. Frontend](Frontend)
 
-* [A1 Assignment](https://github.com/uxtothemax/shrekconnect/wiki/A1)
-* [Progressive Enhancement](https://github.com/uxtothemax/shrekconnect/wiki/Progressive-Enhancement)
-* [Code Plan](https://github.com/uxtothemax/shrekconnect/wiki/Code-Plan)
+[💯 A1 Assignment](A1)  
+[🍰 Progressive Enhancement](Progressive-Enhancement)  
+[🌱 Code Plan](Code-Plan)  
+[📑 Eloquent JavaScript Notes](Eloquent-JavaScript)  
+[🎵 Notes Lessons](Notes-Frontend)
 
-### **[Eloquent JavaScript](https://github.com/uxtothemax/shrekconnect/wiki/Eloquent-JavaScript)**
+## [3. Backend](Backend)
 
-* [Chapter 13: JavaScript And The Browser](https://github.com/uxtothemax/shrekconnect/wiki/Chapter-13)
-* [Chapter 14: The Document Object Model](https://github.com/uxtothemax/shrekconnect/wiki/Chapter-14)
-* [Chapter 15: Handling Events](https://github.com/uxtothemax/shrekconnect/wiki/Chapter-15)
-
-## **[3. Backend](https://github.com/uxtothemax/shrekconnect/wiki/Backend)**
-
-* [Topic: Helmet](https://github.com/uxtothemax/shrekconnect/wiki/Helmet)
-
-## **[4. Notes](https://github.com/uxtothemax/shrekconnect/wiki/Notes)**
+[🔐 Topic: Helmet](Helmet)  
+[📓 Notes Lessons](Notes-Backend)

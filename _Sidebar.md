@@ -18,7 +18,7 @@
 
 ## Frontend
 
-[💯 A1 Assignment](A1)  
+[💯 A1](A1)  
 [🍰 Progressive Enhancement](Progressive-Enhancement)  
 [🌱 Code Plan](Code-Plan)  
 [📑 Eloquent JavaScript Notes](Eloquent-JavaScript)  
